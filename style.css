@@ -6,7 +6,7 @@ body {
   margin: 0;
   min-height: 100vh;
   padding: 16vh 5vw 0;
-  background: #7fd0ea;
+  background: #7fd0ea url(rink.svg) bottom / cover no-repeat;
   color: #22314f;
   font: 3vh/1.4 Text, sans-serif;
 }
